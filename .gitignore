@@ -1,6 +1,8 @@
 temp_frames/
 temp_alineados/
+temp_alineados_sota/
 resultado_dicom_final/
+__pycache__/
 WhatsApp*
 yolo*
 *.bk
